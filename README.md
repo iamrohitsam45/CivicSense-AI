@@ -69,4 +69,10 @@ TypeScript, Express 5, MongoDB, Redis, BullMQ and Socket.IO on the server. Next.
 ## Documentation
 
 [Setup](docs/SETUP.md), [Architecture](docs/ARCHITECTURE.md), [Database](docs/DATABASE.md), [AI](docs/AI.md), [Security](docs/SECURITY.md), [Testing](docs/TESTING.md), [Deployment](docs/DEPLOYMENT.md), [Troubleshooting](docs/TROUBLESHOOTING.md), [API: OpenAPI](docs/api/openapi.json) and [Postman](docs/api/civicsense.postman_collection.json), [Demo script and interview notes](docs/PORTFOLIO.md)
-# CivicSense-AI
+# CivicSense-AI Demo 
+<img width="400" height="194" alt="Screen Recording 2026-12-27 at 5 59 38 PM" src="https://github.com/user-attachments/assets/a54ea8e5-c0ed-4e5d-90f7-674e5414e052" />
+
+
+
+
+
