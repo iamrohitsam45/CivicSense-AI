@@ -1,0 +1,58 @@
+# Full stack for local use: docker compose up --build, then docker compose run --rm seed
+x-api: &api
+  build: { context: ., dockerfile: infrastructure/docker/api.Dockerfile }
+  image: civicsense-api
+  environment: &api-env
+    # Local HTTP only. Production mode would mark the session cookie Secure and demand real secrets.
+    NODE_ENV: development
+    WORKER_MODE: api
+    MONGODB_URI: mongodb://mongo:27017/civicsense
+    REDIS_URL: redis://redis:6379
+    JWT_ACCESS_SECRET: ${JWT_ACCESS_SECRET:?Run npm run setup, or set JWT_ACCESS_SECRET in .env}
+    FILE_SIGNING_SECRET: ${FILE_SIGNING_SECRET:?Run npm run setup, or set FILE_SIGNING_SECRET in .env}
+    CORS_ORIGINS: http://localhost:3000
+    LOCAL_STORAGE_DIR: /data/uploads
+    AI_PROVIDER: ${AI_PROVIDER:-mock}
+    ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    ANTHROPIC_MODEL: ${ANTHROPIC_MODEL:-claude-haiku-5-5}
+    GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.8-flash}
+    AI_ENGINE_URL: http://ai-engine:8000
+    AI_ENGINE_TOKEN: ${AI_ENGINE_TOKEN:-local-only-engine-token}
+  volumes: [uploads:/data/uploads]
+  depends_on:
+    mongo: { condition: service_healthy }
+    redis: { condition: service_healthy }
+
+services:
+  mongo:
+    image: mongo:8.0
+    volumes: [mongo:/data/db]
+    healthcheck: { test: [CMD, mongosh, --quiet, --eval, "db.adminCommand('ping').ok"], interval: 5s, timeout: 5s, retries: 20 }
+  redis:
+    image: redis:7-alpine
+    # BullMQ needs keys to stay until it removes them.
+    command: [redis-server, --maxmemory-policy, noeviction, --appendonly, 'yes']
+    volumes: [redis:/data]
+    healthcheck: { test: [CMD, redis-cli, ping], interval: 5s, timeout: 3s, retries: 20 }
+  api:
+    <<: *api
+    ports: ['4000:4000']
+  worker:
+    <<: *api
+    command: [node, dist/worker.js]
+    healthcheck: { disable: true }
+  ai-engine:
+    build: { context: ., dockerfile: infrastructure/docker/ai-engine.Dockerfile }
+    environment: { AI_ENGINE_TOKEN: '${AI_ENGINE_TOKEN:-local-only-engine-token}' }
+  web:
+    build: { context: ., dockerfile: infrastructure/docker/web.Dockerfile }
+    ports: ['3000:3000']
+    depends_on: [api]
+  seed:
+    <<: *api
+    profiles: [tools]
+    command: [node, dist/seed-cli.js]
+    healthcheck: { disable: true }
+
+volumes: { mongo: {}, redis: {}, uploads: {} }

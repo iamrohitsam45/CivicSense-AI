@@ -1,0 +1,10 @@
+{
+  "name": "knowledge_vector",
+  "type": "vectorSearch",
+  "definition": {
+    "fields": [
+      { "type": "vector", "path": "vector", "numDimensions": 384, "similarity": "cosine" },
+      { "type": "filter", "path": "language" }
+    ]
+  }
+}

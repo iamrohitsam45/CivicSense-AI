@@ -1,0 +1,390 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		568D8E604FDD2EC796F5111D /* CivicSenseCore in Frameworks */ = {isa = PBXBuildFile; productRef = B0FEFF47D198F76EB5D2CD30 /* CivicSenseCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		431387EB7262E1CFC79B125E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC844ABCCFC0D132D087C1C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 299779D61F7384D22E5DC156;
+			remoteInfo = CivicSense;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		CC36A0AE4FCFEF9C0A1C318E /* CivicSense.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CivicSense.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		92B7B667BFEB25DF7B5B0066 /* CivicSenseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CivicSenseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1F9FB59CABA7829EFDB5A33A /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		289AC857C981CD8CF3F0199F /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		707A1B8AA6F495C9BF6658C2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		107135D82C0898ACC5295C33 /* CivicSense */ = {isa = PBXFileSystemSynchronizedRootGroup; path = CivicSense; sourceTree = "<group>"; };
+		C00425797DE3C98E7B32E814 /* CivicSenseUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = CivicSenseUITests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A3CA1634887C34A6E890F6A9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				568D8E604FDD2EC796F5111D /* CivicSenseCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2460B253FB566067962C63C2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		63A9F0EA7BB98050796B649E = {
+			isa = PBXGroup;
+			children = (
+				107135D82C0898ACC5295C33 /* CivicSense */,
+				C00425797DE3C98E7B32E814 /* CivicSenseUITests */,
+				7E496373738AEA0BDB52EE96 /* Config */,
+				3936A56E033FE156B0D38F79 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7E496373738AEA0BDB52EE96 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				1F9FB59CABA7829EFDB5A33A /* Debug.xcconfig */,
+				289AC857C981CD8CF3F0199F /* Release.xcconfig */,
+				707A1B8AA6F495C9BF6658C2 /* Info.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		3936A56E033FE156B0D38F79 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CC36A0AE4FCFEF9C0A1C318E /* CivicSense.app */,
+				92B7B667BFEB25DF7B5B0066 /* CivicSenseUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		299779D61F7384D22E5DC156 /* CivicSense */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4132F69B986A244D2B8DB735 /* Build configuration list for PBXNativeTarget "CivicSense" */;
+			buildPhases = (
+				0F1F7B6FEE9A73CB77331F06 /* Sources */,
+				A3CA1634887C34A6E890F6A9 /* Frameworks */,
+				233540935F08000BB4D55A07 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				107135D82C0898ACC5295C33 /* CivicSense */,
+			);
+			name = CivicSense;
+			packageProductDependencies = (
+				B0FEFF47D198F76EB5D2CD30 /* CivicSenseCore */,
+			);
+			productName = CivicSense;
+			productReference = CC36A0AE4FCFEF9C0A1C318E /* CivicSense.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BB07434EFC81B1ABEEDA712C /* CivicSenseUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84BAF9CBB0B4907FBFB4EB13 /* Build configuration list for PBXNativeTarget "CivicSenseUITests" */;
+			buildPhases = (
+				58B829075BEB22DD23C93125 /* Sources */,
+				2460B253FB566067962C63C2 /* Frameworks */,
+				0EB46665ADDF43389AE95005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2254342BECCEAFBD04538E0A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C00425797DE3C98E7B32E814 /* CivicSenseUITests */,
+			);
+			name = CivicSenseUITests;
+			productName = CivicSenseUITests;
+			productReference = 92B7B667BFEB25DF7B5B0066 /* CivicSenseUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4DC844ABCCFC0D132D087C1C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					299779D61F7384D22E5DC156 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					BB07434EFC81B1ABEEDA712C = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 299779D61F7384D22E5DC156;
+					};
+				};
+			};
+			buildConfigurationList = 2D6CADEF21B99EA5E890ABE8 /* Build configuration list for PBXProject "CivicSense" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				kn,
+				hi,
+			);
+			mainGroup = 63A9F0EA7BB98050796B649E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A46A1BCE0B67C45BEC8F435B /* XCLocalSwiftPackageReference "CivicSenseCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3936A56E033FE156B0D38F79 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				299779D61F7384D22E5DC156 /* CivicSense */,
+				BB07434EFC81B1ABEEDA712C /* CivicSenseUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		233540935F08000BB4D55A07 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0EB46665ADDF43389AE95005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0F1F7B6FEE9A73CB77331F06 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		58B829075BEB22DD23C93125 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2254342BECCEAFBD04538E0A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 299779D61F7384D22E5DC156 /* CivicSense */;
+			targetProxy = 431387EB7262E1CFC79B125E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B69466B536F8CE43B6356EC1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		64E1E1CBE1CA8E88EF3A838A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		523AF537946B79C4F8369ED3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1F9FB59CABA7829EFDB5A33A /* Debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = CivicSense;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take photos of civic issues to include in your report.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Unlock CivicSense with Face ID if you turn on app lock.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Mark where an issue is and show reports near you.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Describe an issue by speaking.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Turn what you say into the text of your report.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.civicsense;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C582DEC943FF7B743AA0691D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 289AC857C981CD8CF3F0199F /* Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = CivicSense;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take photos of civic issues to include in your report.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Unlock CivicSense with Face ID if you turn on app lock.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Mark where an issue is and show reports near you.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Describe an issue by speaking.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Turn what you say into the text of your report.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.civicsense;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3DFE3D7A171097592CB00D6A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.civicsense.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = CivicSense;
+			};
+			name = Debug;
+		};
+		BACEEBEBC179D3CDB726F5CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.civicsense.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = CivicSense;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2D6CADEF21B99EA5E890ABE8 /* Build configuration list for PBXProject "CivicSense" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B69466B536F8CE43B6356EC1 /* Debug */,
+				64E1E1CBE1CA8E88EF3A838A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4132F69B986A244D2B8DB735 /* Build configuration list for PBXNativeTarget "CivicSense" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				523AF537946B79C4F8369ED3 /* Debug */,
+				C582DEC943FF7B743AA0691D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84BAF9CBB0B4907FBFB4EB13 /* Build configuration list for PBXNativeTarget "CivicSenseUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DFE3D7A171097592CB00D6A /* Debug */,
+				BACEEBEBC179D3CDB726F5CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A46A1BCE0B67C45BEC8F435B /* XCLocalSwiftPackageReference "CivicSenseCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = CivicSenseCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B0FEFF47D198F76EB5D2CD30 /* CivicSenseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CivicSenseCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4DC844ABCCFC0D132D087C1C /* Project object */;
+}

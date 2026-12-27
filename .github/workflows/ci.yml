@@ -1,0 +1,81 @@
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+concurrency: { group: '${{ github.workflow }}-${{ github.ref }}', cancel-in-progress: true }
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm audit --audit-level=high
+
+  test:
+    runs-on: ubuntu-latest
+    services:
+      mongo: { image: 'mongo:8.0', ports: ['27017:27017'] }
+      redis: { image: 'redis:7-alpine', ports: ['6379:6379'] }
+    env: { TEST_MONGODB_URI: 'mongodb://127.0.0.1:27017', E2E_MONGODB_URI: 'mongodb://127.0.0.1:27017/civicsense_e2e' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm test -w @civicsense/validation
+      - run: npm run test:coverage
+      - run: npm test -w @civicsense/web
+      - run: npm run build
+      - name: Production build with a separate worker
+        env:
+          NODE_ENV: production
+          MONGODB_URI: mongodb://127.0.0.1:27017/smoke
+          REDIS_URL: redis://127.0.0.1:6379
+          JWT_ACCESS_SECRET: ci-only-secret-ci-only-secret-0001
+          FILE_SIGNING_SECRET: ci-only-secret-ci-only-secret-0002
+          SEED_PASSWORD: CivicDemo2026
+          CHECK_LIMITS: '1'
+        run: |
+          (cd apps/api && node dist/seed-cli.js)
+          (cd apps/api && WORKER_MODE=api node dist/server.js & cd apps/api && node dist/worker.js &)
+          for i in $(seq 30); do curl -sf localhost:4000/ready && break; sleep 1; done
+          node tests/smoke.mjs
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with: { name: playwright, path: test-results }
+
+  ai-engine:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: services/ai-engine } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: pip install -e '.[dev]'
+      - run: python -m pytest -q
+
+  ios:
+    runs-on: macos-15
+    defaults: { run: { working-directory: apps/ios } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift test --package-path CivicSenseCore
+      - name: Build and test the app
+        run: |
+          DEVICE=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if 'iPhone' in x['name']][-1])")
+          xcodebuild test -project CivicSense.xcodeproj -scheme CivicSense -destination "id=$DEVICE" CODE_SIGNING_ALLOWED=NO
+
+  images:
+    runs-on: ubuntu-latest
+    strategy: { matrix: { image: [api, web, ai-engine] } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -f infrastructure/docker/${{ matrix.image }}.Dockerfile .

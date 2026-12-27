@@ -1,0 +1,34 @@
+# Render Blueprint for the API and worker. Copy to the repository root as render.yaml to use it.
+# Creating these services can cost money. Review plans on Render before you apply it.
+services:
+  - type: web
+    name: civicsense-api
+    runtime: docker
+    dockerfilePath: ./infrastructure/docker/api.Dockerfile
+    dockerContext: .
+    region: singapore
+    plan: starter
+    healthCheckPath: /ready
+    envVars: &env
+      - { key: NODE_ENV, value: production }
+      - { key: WORKER_MODE, value: api }
+      - { key: STORAGE_DRIVER, value: s3 }
+      - { key: AI_PROVIDER, value: mock }
+      - { key: MONGODB_URI, sync: false }
+      - { key: REDIS_URL, sync: false }
+      - { key: JWT_ACCESS_SECRET, sync: false }
+      - { key: FILE_SIGNING_SECRET, sync: false }
+      - { key: CORS_ORIGINS, sync: false }
+      - { key: S3_BUCKET, sync: false }
+      - { key: S3_REGION, sync: false }
+      - { key: S3_ACCESS_KEY_ID, sync: false }
+      - { key: S3_SECRET_ACCESS_KEY, sync: false }
+  - type: worker
+    name: civicsense-worker
+    runtime: docker
+    dockerfilePath: ./infrastructure/docker/api.Dockerfile
+    dockerContext: .
+    dockerCommand: node dist/worker.js
+    region: singapore
+    plan: starter
+    envVars: *env

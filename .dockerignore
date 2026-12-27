@@ -1,0 +1,16 @@
+**/node_modules
+**/dist
+**/.next
+**/coverage
+**/uploads
+**/.test-uploads
+.demo
+.git
+.env
+**/.env*
+!.env.example
+apps/ios
+docs
+test-results
+**/__pycache__
+**/.venv

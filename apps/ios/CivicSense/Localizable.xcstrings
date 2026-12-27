@@ -1,0 +1,3318 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "A face may be visible. Consider another photo, or keep it private.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮುಖ ಕಾಣಿಸುತ್ತಿರಬಹುದು. ಬೇರೆ ಫೋಟೋ ಬಳಸಿ ಅಥವಾ ಖಾಸಗಿಯಾಗಿಡಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कोई चेहरा दिख सकता है। दूसरी फ़ोटो चुनें या इसे निजी रखें।"
+          }
+        }
+      }
+    },
+    "AI suggestion, not verified": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "AI ಸಲಹೆ, ಪರಿಶೀಲಿಸಿಲ್ಲ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "AI सुझाव, सत्यापित नहीं"
+          }
+        }
+      }
+    },
+    "AI suggests the details. You correct them, and a person reviews every report.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "AI ವಿವರಗಳನ್ನು ಸೂಚಿಸುತ್ತದೆ. ನೀವು ಸರಿಪಡಿಸುತ್ತೀರಿ, ಪ್ರತಿ ವರದಿಯನ್ನು ವ್ಯಕ್ತಿಯೊಬ್ಬರು ಪರಿಶೀಲಿಸುತ್ತಾರೆ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "AI विवरण सुझाता है। आप सुधारते हैं, और हर रिपोर्ट की समीक्षा एक व्यक्ति करता है।"
+          }
+        }
+      }
+    },
+    "About %lld m away": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸುಮಾರು %lld ಮೀ ದೂರ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "लगभग %lld मीटर दूर"
+          }
+        }
+      }
+    },
+    "Accessibility and display": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸುಲಭ ಬಳಕೆ ಮತ್ತು ಪ್ರದರ್ಶನ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सुगमता और डिस्प्ले"
+          }
+        }
+      }
+    },
+    "Accessibility issue": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಪ್ರವೇಶ ಸೌಲಭ್ಯದ ಸಮಸ್ಯೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सुगमता की समस्या"
+          }
+        }
+      }
+    },
+    "Active reports": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸಕ್ರಿಯ ವರದಿಗಳು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सक्रिय रिपोर्ट"
+          }
+        }
+      }
+    },
+    "Activity": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಚಟುವಟಿಕೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "गतिविधि"
+          }
+        }
+      }
+    },
+    "Add a comment": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಅಭಿಪ್ರಾಯ ಸೇರಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "टिप्पणी जोड़ें"
+          }
+        }
+      }
+    },
+    "Add a title of at least 5 characters and a description of at least 10.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕನಿಷ್ಠ 5 ಅಕ್ಷರಗಳ ಶೀರ್ಷಿಕೆ ಮತ್ತು 10 ಅಕ್ಷರಗಳ ವಿವರಣೆ ಸೇರಿಸಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कम से कम 5 अक्षरों का शीर्षक और 10 अक्षरों का विवरण जोड़ें।"
+          }
+        }
+      }
+    },
+    "Add comment": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಅಭಿಪ್ರಾಯ ಸೇರಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "टिप्पणी जोड़ें"
+          }
+        }
+      }
+    },
+    "After": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಂತರ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "बाद में"
+          }
+        }
+      }
+    },
+    "All categories": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಎಲ್ಲಾ ವರ್ಗಗಳು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सभी श्रेणियाँ"
+          }
+        }
+      }
+    },
+    "Allow camera access in Settings, or choose a photo from your library.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಕ್ಯಾಮೆರಾ ಅನುಮತಿಸಿ ಅಥವಾ ಗ್ಯಾಲರಿಯಿಂದ ಫೋಟೋ ಆಯ್ಕೆ ಮಾಡಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सेटिंग्स में कैमरा की अनुमति दें या लाइब्रेरी से फ़ोटो चुनें।"
+          }
+        }
+      }
+    },
+    "Allow the microphone and speech recognition in Settings, or type instead.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಮೈಕ್ರೊಫೋನ್ ಅನುಮತಿಸಿ ಅಥವಾ ಟೈಪ್ ಮಾಡಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सेटिंग्स में माइक्रोफ़ोन की अनुमति दें या टाइप करें।"
+          }
+        }
+      }
+    },
+    "Always use larger text": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಯಾವಾಗಲೂ ದೊಡ್ಡ ಅಕ್ಷರ ಬಳಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "हमेशा बड़ा टेक्स्ट इस्तेमाल करें"
+          }
+        }
+      }
+    },
+    "An independent demonstration project. Not a government service. In an emergency call 112.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸ್ವತಂತ್ರ ಪ್ರದರ್ಶನ ಯೋಜನೆ. ಸರ್ಕಾರಿ ಸೇವೆಯಲ್ಲ. ತುರ್ತು ಸಂದರ್ಭದಲ್ಲಿ 112 ಗೆ ಕರೆ ಮಾಡಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "एक स्वतंत्र प्रदर्शन परियोजना। सरकारी सेवा नहीं। आपात स्थिति में 112 पर कॉल करें।"
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನೋಟ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रूप"
+          }
+        }
+      }
+    },
+    "Ask about reporting or a ticket": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವರದಿ ಅಥವಾ ಟಿಕೆಟ್ ಬಗ್ಗೆ ಕೇಳಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रिपोर्ट या टिकट के बारे में पूछें"
+          }
+        }
+      }
+    },
+    "Assigned": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿಯೋಜಿಸಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सौंपी गई"
+          }
+        }
+      }
+    },
+    "Assistant": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸಹಾಯಕ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सहायक"
+          }
+        }
+      }
+    },
+    "At least 10 characters, with a letter and a number.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕನಿಷ್ಠ 10 ಅಕ್ಷರಗಳು, ಒಂದು ಅಕ್ಷರ ಮತ್ತು ಒಂದು ಅಂಕಿ ಇರಬೇಕು."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कम से कम 10 वर्ण, जिनमें एक अक्षर और एक अंक हो।"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಹಿಂದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "वापस"
+          }
+        }
+      }
+    },
+    "Before": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮೊದಲು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "पहले"
+          }
+        }
+      }
+    },
+    "Broken streetlight": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕೆಟ್ಟ ಬೀದಿ ದೀಪ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "खराब स्ट्रीट लाइट"
+          }
+        }
+      }
+    },
+    "Camera unavailable": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕ್ಯಾಮೆರಾ ಲಭ್ಯವಿಲ್ಲ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कैमरा उपलब्ध नहीं"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ರದ್ದುಮಾಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रद्द करें"
+          }
+        }
+      }
+    },
+    "Category": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವರ್ಗ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "श्रेणी"
+          }
+        }
+      }
+    },
+    "Check and send": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಪರಿಶೀಲಿಸಿ ಕಳುಹಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "जाँचें और भेजें"
+          }
+        }
+      }
+    },
+    "Check the draft": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕರಡನ್ನು ಪರಿಶೀಲಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ड्राफ़्ट जाँचें"
+          }
+        }
+      }
+    },
+    "Choose photo": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಫೋಟೋ ಆಯ್ಕೆಮಾಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "फ़ोटो चुनें"
+          }
+        }
+      }
+    },
+    "Choose the place": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "स्थान चुनें"
+          }
+        }
+      }
+    },
+    "CivicSense AI is an independent demonstration project, not a government service. In an emergency call 112.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "CivicSense AI ಸ್ವತಂತ್ರ ಪ್ರದರ್ಶನ ಯೋಜನೆ, ಸರ್ಕಾರಿ ಸೇವೆಯಲ್ಲ. ತುರ್ತು ಸಂದರ್ಭದಲ್ಲಿ 112 ಗೆ ಕರೆ ಮಾಡಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "CivicSense AI एक स्वतंत्र प्रदर्शन परियोजना है, सरकारी सेवा नहीं। आपात स्थिति में 112 पर कॉल करें।"
+          }
+        }
+      }
+    },
+    "CivicSense AI is loading": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "CivicSense AI ತೆರೆಯುತ್ತಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "CivicSense AI खुल रहा है"
+          }
+        }
+      }
+    },
+    "CivicSense also follows your iPhone settings for text size, bold text, contrast, reduced motion and VoiceOver.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಅಕ್ಷರ ಗಾತ್ರ, ದಪ್ಪ ಅಕ್ಷರ, ಕಾಂಟ್ರಾಸ್ಟ್, ಕಡಿಮೆ ಚಲನೆ ಮತ್ತು VoiceOver ಗೆ CivicSense ನಿಮ್ಮ iPhone ಸೆಟ್ಟಿಂಗ್ಸ್ ಅನುಸರಿಸುತ್ತದೆ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "टेक्स्ट आकार, बोल्ड, कंट्रास्ट, कम गति और VoiceOver के लिए CivicSense आपकी iPhone सेटिंग्स का पालन करता है।"
+          }
+        }
+      }
+    },
+    "CivicSense is locked": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "CivicSense ಲಾಕ್ ಆಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "CivicSense लॉक है"
+          }
+        }
+      }
+    },
+    "Close camera": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕ್ಯಾಮೆರಾ ಮುಚ್ಚಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कैमरा बंद करें"
+          }
+        }
+      }
+    },
+    "Closed": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮುಚ್ಚಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "बंद"
+          }
+        }
+      }
+    },
+    "Comments": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಅಭಿಪ್ರಾಯಗಳು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "टिप्पणियाँ"
+          }
+        }
+      }
+    },
+    "Could not load": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ತೆರೆಯಲು ಆಗಲಿಲ್ಲ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "लोड नहीं हो सका"
+          }
+        }
+      }
+    },
+    "Could not reconnect. Try again shortly.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮರುಸಂಪರ್ಕ ಆಗಲಿಲ್ಲ. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಪ್ರಯತ್ನಿಸಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "दोबारा कनेक्ट नहीं हो सका। थोड़ी देर बाद प्रयास करें।"
+          }
+        }
+      }
+    },
+    "Create account": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಖಾತೆ ರಚಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "खाता बनाएँ"
+          }
+        }
+      }
+    },
+    "Create an account": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಖಾತೆ ರಚಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "खाता बनाएँ"
+          }
+        }
+      }
+    },
+    "Create your account": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿಮ್ಮ ಖಾತೆ ರಚಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अपना खाता बनाएँ"
+          }
+        }
+      }
+    },
+    "Critical": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಅತಿ ಗಂಭೀರ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अति गंभीर"
+          }
+        }
+      }
+    },
+    "Damaged footpath": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಹಾಳಾದ ಪಾದಚಾರಿ ಮಾರ್ಗ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "टूटा फुटपाथ"
+          }
+        }
+      }
+    },
+    "Dark": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಗಾಢ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "गहरा"
+          }
+        }
+      }
+    },
+    "Deep pothole near the bus stop": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಬಸ್ ನಿಲ್ದಾಣದ ಹತ್ತಿರ ಆಳವಾದ ಗುಂಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "बस स्टॉप के पास गहरा गड्ढा"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಅಳಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "हटाएँ"
+          }
+        }
+      }
+    },
+    "Delete my account": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನನ್ನ ಖಾತೆ ಅಳಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "मेरा खाता हटाएँ"
+          }
+        }
+      }
+    },
+    "Demo data": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮಾದರಿ ಮಾಹಿತಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "डेमो डेटा"
+          }
+        }
+      }
+    },
+    "Department": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಇಲಾಖೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "विभाग"
+          }
+        }
+      }
+    },
+    "Describe it": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವಿವರಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "वर्णन करें"
+          }
+        }
+      }
+    },
+    "Description": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವಿವರಣೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "विवरण"
+          }
+        }
+      }
+    },
+    "Details": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವಿವರಗಳು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "विवरण"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮುಗಿಯಿತು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "हो गया"
+          }
+        }
+      }
+    },
+    "Download my data": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನನ್ನ ಮಾಹಿತಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "मेरा डेटा डाउनलोड करें"
+          }
+        }
+      }
+    },
+    "Draft": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕರಡು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ड्राफ़्ट"
+          }
+        }
+      }
+    },
+    "Draft my report": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನನ್ನ ವರದಿಯ ಕರಡು ಮಾಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "मेरी रिपोर्ट का ड्राफ़्ट बनाएँ"
+          }
+        }
+      }
+    },
+    "Drafting your report": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕರಡು ಸಿದ್ಧವಾಗುತ್ತಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ड्राफ़्ट बन रहा है"
+          }
+        }
+      }
+    },
+    "Drainage blockage": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಚರಂಡಿ ತಡೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "नाली जाम"
+          }
+        }
+      }
+    },
+    "Duplicate": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಕಲು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "डुप्लिकेट"
+          }
+        }
+      }
+    },
+    "Email": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಇಮೇಲ್"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ईमेल"
+          }
+        }
+      }
+    },
+    "Escalated": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮೇಲಧಿಕಾರಿಗೆ ಕಳುಹಿಸಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "उच्च स्तर पर भेजी गई"
+          }
+        }
+      }
+    },
+    "Explore": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಅನ್ವೇಷಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "खोजें"
+          }
+        }
+      }
+    },
+    "Filter": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಫಿಲ್ಟರ್"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "फ़िल्टर"
+          }
+        }
+      }
+    },
+    "Fixed": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸರಿಪಡಿಸಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ठीक हुई"
+          }
+        }
+      }
+    },
+    "Follow this report": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಈ ವರದಿಯನ್ನು ಅನುಸರಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "इस रिपोर्ट को देखें"
+          }
+        }
+      }
+    },
+    "Garbage accumulation": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕಸದ ರಾಶಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कूड़े का ढेर"
+          }
+        }
+      }
+    },
+    "Get started": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಪ್ರಾರಂಭಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "शुरू करें"
+          }
+        }
+      }
+    },
+    "Hello, %@": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಮಸ್ಕಾರ, %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "नमस्ते, %@"
+          }
+        }
+      }
+    },
+    "High": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಹೆಚ್ಚು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अधिक"
+          }
+        }
+      }
+    },
+    "Home": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮುಖಪುಟ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "होम"
+          }
+        }
+      }
+    },
+    "How was the repair?": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ದುರಸ್ತಿ ಹೇಗಿತ್ತು?"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "मरम्मत कैसी रही?"
+          }
+        }
+      }
+    },
+    "I already have an account": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನನ್ನ ಬಳಿ ಈಗಾಗಲೇ ಖಾತೆ ಇದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "मेरा खाता पहले से है"
+          }
+        }
+      }
+    },
+    "Illegal dumping": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಅಕ್ರಮ ತ್ಯಾಜ್ಯ ಸುರಿಯುವಿಕೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अवैध कचरा फेंकना"
+          }
+        }
+      }
+    },
+    "In progress": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕೆಲಸ ನಡೆಯುತ್ತಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कार्य जारी"
+          }
+        }
+      }
+    },
+    "Infrastructure damage": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮೂಲಸೌಕರ್ಯ ಹಾನಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "बुनियादी ढाँचे को नुकसान"
+          }
+        }
+      }
+    },
+    "Is it one of these?": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಇವುಗಳಲ್ಲಿ ಒಂದೇ?"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "क्या यह इनमें से एक है?"
+          }
+        }
+      }
+    },
+    "It is fixed. Close the report": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸರಿಯಾಗಿದೆ. ವರದಿ ಮುಚ್ಚಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ठीक हो गई। रिपोर्ट बंद करें"
+          }
+        }
+      }
+    },
+    "It is not fixed. Reopen": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸರಿಯಾಗಿಲ್ಲ. ಮತ್ತೆ ತೆರೆಯಿರಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ठीक नहीं हुई। फिर से खोलें"
+          }
+        }
+      }
+    },
+    "It will be sent automatically when you are back online.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಇಂಟರ್ನೆಟ್ ಬಂದಾಗ ತಾನಾಗಿಯೇ ಕಳುಹಿಸಲಾಗುತ್ತದೆ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ऑनलाइन होते ही यह अपने आप भेज दी जाएगी।"
+          }
+        }
+      }
+    },
+    "Landmark (optional)": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಹೆಗ್ಗುರುತು (ಐಚ್ಛಿಕ)"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "पहचान चिह्न (वैकल्पिक)"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಭಾಷೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "भाषा"
+          }
+        }
+      }
+    },
+    "Light": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ತಿಳಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "हल्का"
+          }
+        }
+      }
+    },
+    "Loading": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ತೆರೆಯುತ್ತಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "लोड हो रहा है"
+          }
+        }
+      }
+    },
+    "Location access is off. Tap the map to choose the place.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸ್ಥಳದ ಅನುಮತಿ ಆಫ್ ಆಗಿದೆ. ನಕ್ಷೆಯ ಮೇಲೆ ಒತ್ತಿ ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "लोकेशन की अनुमति बंद है। नक्शे पर टैप करके स्थान चुनें।"
+          }
+        }
+      }
+    },
+    "Log in": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಲಾಗಿನ್"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "लॉग इन"
+          }
+        }
+      }
+    },
+    "Log out": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಲಾಗ್ ಔಟ್"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "लॉग आउट"
+          }
+        }
+      }
+    },
+    "Looking that up": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಹುಡುಕುತ್ತಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "खोजा जा रहा है"
+          }
+        }
+      }
+    },
+    "Low": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕಡಿಮೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कम"
+          }
+        }
+      }
+    },
+    "Map for choosing the place": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸ್ಥಳ ಆಯ್ಕೆಯ ನಕ್ಷೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "स्थान चुनने का नक्शा"
+          }
+        }
+      }
+    },
+    "Match device": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸಾಧನದಂತೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "डिवाइस के अनुसार"
+          }
+        }
+      }
+    },
+    "Medium": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮಧ್ಯಮ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "मध्यम"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಹೆಸರು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "नाम"
+          }
+        }
+      }
+    },
+    "Near you": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿಮ್ಮ ಹತ್ತಿರ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपके पास"
+          }
+        }
+      }
+    },
+    "Next": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮುಂದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आगे"
+          }
+        }
+      }
+    },
+    "No AI draft right now. Fill in the details and send it; it will be queued if you are offline.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸದ್ಯ AI ಕರಡು ಇಲ್ಲ. ವಿವರ ತುಂಬಿ ಕಳುಹಿಸಿ; ಆಫ್‌ಲೈನ್ ಇದ್ದರೆ ನಂತರ ಕಳುಹಿಸಲಾಗುತ್ತದೆ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अभी AI ड्राफ़्ट नहीं है। विवरण भरकर भेजें; ऑफ़लाइन होने पर बाद में भेज दी जाएगी।"
+          }
+        }
+      }
+    },
+    "No notifications yet": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಇನ್ನೂ ಸೂಚನೆಗಳಿಲ್ಲ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अभी कोई सूचना नहीं"
+          }
+        }
+      }
+    },
+    "No open reports within 2 km.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "2 ಕಿ.ಮೀ ಒಳಗೆ ತೆರೆದ ವರದಿಗಳಿಲ್ಲ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "2 किमी के भीतर कोई खुली रिपोर्ट नहीं।"
+          }
+        }
+      }
+    },
+    "No reports match": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಹೊಂದುವ ವರದಿಗಳಿಲ್ಲ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कोई रिपोर्ट मेल नहीं खाती"
+          }
+        }
+      }
+    },
+    "No reports yet": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಇನ್ನೂ ವರದಿಗಳಿಲ್ಲ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अभी कोई रिपोर्ट नहीं"
+          }
+        }
+      }
+    },
+    "Nothing open. When you report something, you can follow it here.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಯಾವುದೂ ತೆರೆದಿಲ್ಲ. ನೀವು ವರದಿ ಮಾಡಿದಾಗ ಇಲ್ಲಿ ನೋಡಬಹುದು."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कुछ खुला नहीं है। रिपोर्ट करने पर उसे यहाँ देख सकते हैं।"
+          }
+        }
+      }
+    },
+    "Notifications": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸೂಚನೆಗಳು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सूचनाएँ"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸರಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ठीक है"
+          }
+        }
+      }
+    },
+    "Only after an administrator verifies the report.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿರ್ವಾಹಕರು ವರದಿಯನ್ನು ದೃಢೀಕರಿಸಿದ ನಂತರ ಮಾತ್ರ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "केवल व्यवस्थापक के सत्यापन के बाद।"
+          }
+        }
+      }
+    },
+    "Open": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ತೆರೆದಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "खुली"
+          }
+        }
+      }
+    },
+    "Open and fixed": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ತೆರೆದ ಮತ್ತು ಸರಿಯಾದ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "खुली और ठीक हुई"
+          }
+        }
+      }
+    },
+    "Opens the report": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವರದಿಯನ್ನು ತೆರೆಯುತ್ತದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रिपोर्ट खोलता है"
+          }
+        }
+      }
+    },
+    "Other": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಇತರೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अन्य"
+          }
+        }
+      }
+    },
+    "Password": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಪಾಸ್‌ವರ್ಡ್"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "पासवर्ड"
+          }
+        }
+      }
+    },
+    "Photo of the issue": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸಮಸ್ಯೆಯ ಫೋಟೋ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "समस्या की फ़ोटो"
+          }
+        }
+      }
+    },
+    "Places are approximate.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸ್ಥಳಗಳು ಅಂದಾಜು."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "स्थान अनुमानित हैं।"
+          }
+        }
+      }
+    },
+    "Potholes & road damage": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಗುಂಡಿ ಮತ್ತು ರಸ್ತೆ ಹಾನಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "गड्ढे और सड़क की खराबी"
+          }
+        }
+      }
+    },
+    "Preferred language": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಇಷ್ಟದ ಭಾಷೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "पसंदीदा भाषा"
+          }
+        }
+      }
+    },
+    "Profile": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಪ್ರೊಫೈಲ್"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "प्रोफ़ाइल"
+          }
+        }
+      }
+    },
+    "Read": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಓದಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "पढ़ी गई"
+          }
+        }
+      }
+    },
+    "Rejected": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ತಿರಸ್ಕರಿಸಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अस्वीकृत"
+          }
+        }
+      }
+    },
+    "Remove photo": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಫೋಟೋ ತೆಗೆಯಿರಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "फ़ोटो हटाएँ"
+          }
+        }
+      }
+    },
+    "Reopen": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮತ್ತೆ ತೆರೆಯಿರಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "फिर से खोलें"
+          }
+        }
+      }
+    },
+    "Reopen this report": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಈ ವರದಿ ಮತ್ತೆ ತೆರೆಯಿರಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "इस रिपोर्ट को फिर से खोलें"
+          }
+        }
+      }
+    },
+    "Reopened": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮತ್ತೆ ತೆರೆಯಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "फिर से खोली गई"
+          }
+        }
+      }
+    },
+    "Repair evidence": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ದುರಸ್ತಿಯ ಪುರಾವೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "मरम्मत का प्रमाण"
+          }
+        }
+      }
+    },
+    "Report": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವರದಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रिपोर्ट"
+          }
+        }
+      }
+    },
+    "Report an issue": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸಮಸ್ಯೆ ವರದಿ ಮಾಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "समस्या दर्ज करें"
+          }
+        }
+      }
+    },
+    "Report sent": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವರದಿ ಕಳುಹಿಸಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रिपोर्ट भेज दी गई"
+          }
+        }
+      }
+    },
+    "Report something else": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಬೇರೆ ಸಮಸ್ಯೆ ವರದಿ ಮಾಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कुछ और दर्ज करें"
+          }
+        }
+      }
+    },
+    "Reporting is for citizens": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವರದಿ ಮಾಡುವುದು ನಾಗರಿಕರಿಗೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रिपोर्ट करना नागरिकों के लिए है"
+          }
+        }
+      }
+    },
+    "Reports": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವರದಿಗಳು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रिपोर्ट"
+          }
+        }
+      }
+    },
+    "Reports you send appear here.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನೀವು ಕಳುಹಿಸಿದ ವರದಿಗಳು ಇಲ್ಲಿ ಕಾಣುತ್ತವೆ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपकी भेजी रिपोर्ट यहाँ दिखेंगी।"
+          }
+        }
+      }
+    },
+    "Require Face ID": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Face ID ಕೇಳಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Face ID ज़रूरी करें"
+          }
+        }
+      }
+    },
+    "Resolution submitted": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಪರಿಹಾರ ಸಲ್ಲಿಸಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "समाधान जमा"
+          }
+        }
+      }
+    },
+    "Resolved": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಪರಿಹರಿಸಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "हल हो गई"
+          }
+        }
+      }
+    },
+    "Saved to send later": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಂತರ ಕಳುಹಿಸಲು ಉಳಿಸಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "बाद में भेजने के लिए सहेजी गई"
+          }
+        }
+      }
+    },
+    "Say what is still wrong.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಇನ್ನೂ ಏನು ಸರಿಯಿಲ್ಲ ಎಂದು ತಿಳಿಸಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "बताएँ कि अब भी क्या ठीक नहीं है।"
+          }
+        }
+      }
+    },
+    "Scan with camera": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕ್ಯಾಮೆರಾದಿಂದ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कैमरे से स्कैन करें"
+          }
+        }
+      }
+    },
+    "Seen on your phone. Tap to add to the description:": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿಮ್ಮ ಫೋನ್ ಗುರುತಿಸಿದ್ದು. ವಿವರಣೆಗೆ ಸೇರಿಸಲು ಒತ್ತಿ:"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपके फ़ोन ने पहचाना। विवरण में जोड़ने के लिए टैप करें:"
+          }
+        }
+      }
+    },
+    "Seen only by people handling the report": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವರದಿ ನಿರ್ವಹಿಸುವವರಿಗೆ ಮಾತ್ರ ಕಾಣುತ್ತದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "केवल रिपोर्ट संभालने वालों को दिखेगा"
+          }
+        }
+      }
+    },
+    "Selected place": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಆಯ್ಕೆಯಾದ ಸ್ಥಳ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "चुना गया स्थान"
+          }
+        }
+      }
+    },
+    "Send now": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಈಗ ಕಳುಹಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अभी भेजें"
+          }
+        }
+      }
+    },
+    "Send question": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಪ್ರಶ್ನೆ ಕಳುಹಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सवाल भेजें"
+          }
+        }
+      }
+    },
+    "Send rating": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ರೇಟಿಂಗ್ ಕಳುಹಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रेटिंग भेजें"
+          }
+        }
+      }
+    },
+    "Send report": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವರದಿ ಕಳುಹಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रिपोर्ट भेजें"
+          }
+        }
+      }
+    },
+    "Send this draft": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಈ ಕರಡನ್ನು ಕಳುಹಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "यह ड्राफ़्ट भेजें"
+          }
+        }
+      }
+    },
+    "Severity": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ತೀವ್ರತೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "गंभीरता"
+          }
+        }
+      }
+    },
+    "Share the export file": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಫೈಲ್ ಹಂಚಿಕೊಳ್ಳಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "फ़ाइल साझा करें"
+          }
+        }
+      }
+    },
+    "Show": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ತೋರಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "दिखाएँ"
+          }
+        }
+      }
+    },
+    "Show as list": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಪಟ್ಟಿಯಾಗಿ ತೋರಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सूची में दिखाएँ"
+          }
+        }
+      }
+    },
+    "Show my photo publicly": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನನ್ನ ಫೋಟೋ ಸಾರ್ವಜನಿಕವಾಗಿ ತೋರಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "मेरी फ़ोटो सार्वजनिक दिखाएँ"
+          }
+        }
+      }
+    },
+    "Show reports near me": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನನ್ನ ಹತ್ತಿರದ ವರದಿಗಳನ್ನು ತೋರಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "मेरे पास की रिपोर्ट दिखाएँ"
+          }
+        }
+      }
+    },
+    "Show the problem": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸಮಸ್ಯೆಯನ್ನು ತೋರಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "समस्या दिखाएँ"
+          }
+        }
+      }
+    },
+    "Simulated AI": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಅನುಕರಿಸಿದ AI"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सिम्युलेटेड AI"
+          }
+        }
+      }
+    },
+    "Something went wrong": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಏನೋ ತಪ್ಪಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कुछ गड़बड़ हुई"
+          }
+        }
+      }
+    },
+    "Speak instead": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮಾತನಾಡಿ ತಿಳಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "बोलकर बताएँ"
+          }
+        }
+      }
+    },
+    "Staff accounts work in the web app.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸಿಬ್ಬಂದಿ ಖಾತೆಗಳು ವೆಬ್ ಆ್ಯಪ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತವೆ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "स्टाफ़ खाते वेब ऐप में काम करते हैं।"
+          }
+        }
+      }
+    },
+    "Stand back, keep the problem in view, and avoid faces and number plates.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸ್ವಲ್ಪ ಹಿಂದೆ ನಿಂತು ಸಮಸ್ಯೆ ಕಾಣುವಂತೆ ತೆಗೆಯಿರಿ. ಮುಖ ಮತ್ತು ನಂಬರ್ ಪ್ಲೇಟ್ ತಪ್ಪಿಸಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "थोड़ा पीछे हटें, समस्या दिखती रहे, और चेहरे व नंबर प्लेट से बचें।"
+          }
+        }
+      }
+    },
+    "State": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸ್ಥಿತಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "स्थिति"
+          }
+        }
+      }
+    },
+    "Step %lld of 3": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "3 ರಲ್ಲಿ ಹಂತ %lld"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "3 में से चरण %lld"
+          }
+        }
+      }
+    },
+    "Stop listening": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಆಲಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सुनना बंद करें"
+          }
+        }
+      }
+    },
+    "Submitted": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸಲ್ಲಿಸಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "दर्ज"
+          }
+        }
+      }
+    },
+    "Support this one instead": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಬದಲಿಗೆ ಇದಕ್ಕೆ ಬೆಂಬಲ ನೀಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "इसके बजाय इसका समर्थन करें"
+          }
+        }
+      }
+    },
+    "Support this report": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಈ ವರದಿಗೆ ಬೆಂಬಲ ನೀಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "इस रिपोर्ट का समर्थन करें"
+          }
+        }
+      }
+    },
+    "Supported": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಬೆಂಬಲಿಸಿದ್ದೀರಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "समर्थन दिया"
+          }
+        }
+      }
+    },
+    "Supporters": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಬೆಂಬಲಿಗರು"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "समर्थक"
+          }
+        }
+      }
+    },
+    "Take a photo, type a line, or speak in English, Kannada or Hindi.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಫೋಟೋ ತೆಗೆಯಿರಿ, ಬರೆಯಿರಿ ಅಥವಾ ಇಂಗ್ಲಿಷ್, ಕನ್ನಡ, ಹಿಂದಿಯಲ್ಲಿ ಮಾತನಾಡಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "फ़ोटो लें, लिखें, या अंग्रेज़ी, कन्नड़ या हिन्दी में बोलें।"
+          }
+        }
+      }
+    },
+    "Take photo": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಫೋಟೋ ತೆಗೆಯಿರಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "फ़ोटो लें"
+          }
+        }
+      }
+    },
+    "Tap the map, or use your current location.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಕ್ಷೆಯ ಮೇಲೆ ಒತ್ತಿ ಅಥವಾ ನಿಮ್ಮ ಸ್ಥಳ ಬಳಸಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "नक्शे पर टैप करें या अपनी लोकेशन इस्तेमाल करें।"
+          }
+        }
+      }
+    },
+    "That did not work": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಅದು ಆಗಲಿಲ್ಲ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "यह नहीं हो सका"
+          }
+        }
+      }
+    },
+    "The microphone could not start. You can type instead.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮೈಕ್ರೊಫೋನ್ ಪ್ರಾರಂಭವಾಗಲಿಲ್ಲ. ಟೈಪ್ ಮಾಡಬಹುದು."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "माइक्रोफ़ोन शुरू नहीं हुआ। आप टाइप कर सकते हैं।"
+          }
+        }
+      }
+    },
+    "The place is approximate to protect the reporter.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವರದಿಗಾರರ ರಕ್ಷಣೆಗಾಗಿ ಸ್ಥಳ ಅಂದಾಜು."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रिपोर्ट करने वाले की सुरक्षा के लिए स्थान अनुमानित है।"
+          }
+        }
+      }
+    },
+    "The server sent an unexpected reply. Try again shortly.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸರ್ವರ್‌ನಿಂದ ಅನಿರೀಕ್ಷಿತ ಉತ್ತರ. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಪ್ರಯತ್ನಿಸಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सर्वर से अनपेक्षित जवाब मिला। थोड़ी देर बाद प्रयास करें।"
+          }
+        }
+      }
+    },
+    "This cannot be undone. Reports you sent stay as anonymous records.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಇದನ್ನು ರದ್ದುಗೊಳಿಸಲಾಗದು. ನೀವು ಕಳುಹಿಸಿದ ವರದಿಗಳು ಅನಾಮಧೇಯವಾಗಿ ಉಳಿಯುತ್ತವೆ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "इसे वापस नहीं किया जा सकता। आपकी भेजी रिपोर्ट गुमनाम रिकॉर्ड के रूप में रहेंगी।"
+          }
+        }
+      }
+    },
+    "Timeline": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕಾಲಾನುಕ್ರಮ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "समयरेखा"
+          }
+        }
+      }
+    },
+    "Title": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಶೀರ್ಷಿಕೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "शीर्षक"
+          }
+        }
+      }
+    },
+    "Traffic signal fault": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸಂಚಾರ ಸಿಗ್ನಲ್ ದೋಷ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ट्रैफ़िक सिग्नल की खराबी"
+          }
+        }
+      }
+    },
+    "Try again": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "फिर से प्रयास करें"
+          }
+        }
+      }
+    },
+    "Turn on notifications": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸೂಚನೆಗಳನ್ನು ಆನ್ ಮಾಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सूचनाएँ चालू करें"
+          }
+        }
+      }
+    },
+    "Turn on notifications for CivicSense in the Settings app.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸೆಟ್ಟಿಂಗ್ಸ್ ಆ್ಯಪ್‌ನಲ್ಲಿ CivicSense ಸೂಚನೆಗಳನ್ನು ಆನ್ ಮಾಡಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सेटिंग्स ऐप में CivicSense की सूचनाएँ चालू करें।"
+          }
+        }
+      }
+    },
+    "Under review": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಪರಿಶೀಲನೆಯಲ್ಲಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "समीक्षा में"
+          }
+        }
+      }
+    },
+    "Unlock": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಅನ್‌ಲಾಕ್ ಮಾಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अनलॉक करें"
+          }
+        }
+      }
+    },
+    "Unlock CivicSense": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "CivicSense ಅನ್‌ಲಾಕ್ ಮಾಡಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "CivicSense अनलॉक करें"
+          }
+        }
+      }
+    },
+    "Unmaintained public space": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿರ್ವಹಣೆ ಇಲ್ಲದ ಸಾರ್ವಜನಿಕ ಸ್ಥಳ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "उपेक्षित सार्वजनिक स्थान"
+          }
+        }
+      }
+    },
+    "Unread": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಓದಿಲ್ಲ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अपठित"
+          }
+        }
+      }
+    },
+    "Updated": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನವೀಕರಿಸಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अपडेट हुई"
+          }
+        }
+      }
+    },
+    "Use my location": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನನ್ನ ಸ್ಥಳ ಬಳಸಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "मेरी लोकेशन इस्तेमाल करें"
+          }
+        }
+      }
+    },
+    "Use my location is easier with VoiceOver": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "VoiceOver ಜೊತೆ \"ನನ್ನ ಸ್ಥಳ ಬಳಸಿ\" ಸುಲಭ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "VoiceOver के साथ \"मेरी लोकेशन इस्तेमाल करें\" आसान है"
+          }
+        }
+      }
+    },
+    "Used for the app, AI drafts, voice input and the assistant.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಆ್ಯಪ್, AI ಕರಡು, ಧ್ವನಿ ಮತ್ತು ಸಹಾಯಕನಿಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ऐप, AI ड्राफ़्ट, आवाज़ और सहायक के लिए इस्तेमाल होती है।"
+          }
+        }
+      }
+    },
+    "Verified": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ದೃಢೀಕರಿಸಲಾಗಿದೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सत्यापित"
+          }
+        }
+      }
+    },
+    "Voice input is not available for this language right now. You can type instead.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಈ ಭಾಷೆಗೆ ಧ್ವನಿ ಸದ್ಯ ಲಭ್ಯವಿಲ್ಲ. ಟೈಪ್ ಮಾಡಬಹುದು."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "इस भाषा के लिए आवाज़ अभी उपलब्ध नहीं है। आप टाइप कर सकते हैं।"
+          }
+        }
+      }
+    },
+    "Waiting to be sent": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಕಳುಹಿಸಲು ಕಾಯುತ್ತಿವೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "भेजे जाने की प्रतीक्षा में"
+          }
+        }
+      }
+    },
+    "Ward": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ವಾರ್ಡ್"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "वार्ड"
+          }
+        }
+      }
+    },
+    "Water leakage": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನೀರಿನ ಸೋರಿಕೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "पानी का रिसाव"
+          }
+        }
+      }
+    },
+    "Waterlogging": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನೀರು ನಿಲ್ಲುವಿಕೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "जलभराव"
+          }
+        }
+      }
+    },
+    "What is still wrong?": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಇನ್ನೂ ಏನು ಸರಿಯಿಲ್ಲ?"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अब भी क्या ठीक नहीं है?"
+          }
+        }
+      }
+    },
+    "What is wrong?": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಸಮಸ್ಯೆ ಏನು?"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "क्या समस्या है?"
+          }
+        }
+      }
+    },
+    "Where is it?": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಎಲ್ಲಿದೆ?"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कहाँ है?"
+          }
+        }
+      }
+    },
+    "Will be sent when you are online.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ಆನ್‌ಲೈನ್ ಆದಾಗ ಕಳುಹಿಸಲಾಗುತ್ತದೆ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ऑनलाइन होने पर भेजी जाएगी।"
+          }
+        }
+      }
+    },
+    "You are offline. Check your connection and try again.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನೀವು ಆಫ್‌ಲೈನ್ ಇದ್ದೀರಿ. ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आप ऑफ़लाइन हैं। कनेक्शन जाँचकर फिर प्रयास करें।"
+          }
+        }
+      }
+    },
+    "You are offline. Reports you send are kept and sent later.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನೀವು ಆಫ್‌ಲೈನ್ ಇದ್ದೀರಿ. ವರದಿಗಳನ್ನು ಉಳಿಸಿ ನಂತರ ಕಳುಹಿಸಲಾಗುತ್ತದೆ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आप ऑफ़लाइन हैं। रिपोर्ट सहेजकर बाद में भेजी जाएँगी।"
+          }
+        }
+      }
+    },
+    "You reported %lld, and %lld were fixed. %lld people supported your reports.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನೀವು %1$lld ವರದಿ ಮಾಡಿದ್ದೀರಿ, %2$lld ಸರಿಯಾಗಿವೆ. %3$lld ಜನ ಬೆಂಬಲಿಸಿದ್ದಾರೆ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपने %1$lld रिपोर्ट कीं, %2$lld ठीक हुईं। %3$lld लोगों ने समर्थन दिया।"
+          }
+        }
+      }
+    },
+    "Your data": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿಮ್ಮ ಮಾಹಿತಿ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपका डेटा"
+          }
+        }
+      }
+    },
+    "Your location could not be found. Tap the map to choose the place.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿಮ್ಮ ಸ್ಥಳ ಸಿಗಲಿಲ್ಲ. ನಕ್ಷೆಯ ಮೇಲೆ ಒತ್ತಿ ಆಯ್ಕೆಮಾಡಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपकी लोकेशन नहीं मिली। नक्शे पर टैप करके चुनें।"
+          }
+        }
+      }
+    },
+    "Your name is never public, and the public map only shows an approximate place.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿಮ್ಮ ಹೆಸರು ಸಾರ್ವಜನಿಕವಲ್ಲ. ಸಾರ್ವಜನಿಕ ನಕ್ಷೆ ಅಂದಾಜು ಸ್ಥಳ ಮಾತ್ರ ತೋರಿಸುತ್ತದೆ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपका नाम कभी सार्वजनिक नहीं होता, और नक्शा केवल अनुमानित स्थान दिखाता है।"
+          }
+        }
+      }
+    },
+    "Your photo": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿಮ್ಮ ಫೋಟೋ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपकी फ़ोटो"
+          }
+        }
+      }
+    },
+    "Your privacy": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿಮ್ಮ ಗೌಪ್ಯತೆ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपकी गोपनीयता"
+          }
+        }
+      }
+    },
+    "Your session has ended. Sign in again.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿಮ್ಮ ಅವಧಿ ಮುಗಿದಿದೆ. ಮತ್ತೆ ಲಾಗಿನ್ ಆಗಿ."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपका सत्र समाप्त हो गया। फिर से लॉग इन करें।"
+          }
+        }
+      }
+    },
+    "Your ticket is %@.": {
+      "localizations": {
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ನಿಮ್ಮ ಟಿಕೆಟ್ %@."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपका टिकट %@ है।"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

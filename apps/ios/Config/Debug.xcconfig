@@ -1,0 +1,4 @@
+// The simulator reaches your Mac as localhost. For a real iPhone use your Mac's LAN name, such as http:/$()/my-mac.local:4000
+// $() keeps Xcode from reading // as a comment.
+API_BASE_URL = http:/$()/localhost:4000
+WEB_HOST = localhost

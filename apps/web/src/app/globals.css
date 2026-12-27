@@ -1,0 +1,98 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/anek-latin/standard.css';
+@import '@fontsource-variable/anek-kannada/index.css';
+@import '@fontsource-variable/anek-devanagari/index.css';
+@import 'leaflet/dist/leaflet.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --page: #eef2fa;
+  --surface: #ffffff;
+  --raised: #f6f8fd;
+  --line: #d3dbec;
+  --ink: #0b1638;
+  --muted: #4b587c;
+  --brand: #1f55e0;
+  --brand-ink: #ffffff;
+  --mint: #047857;
+  --good: #047857;
+  --warn: #92590a;
+  --serious: #b4430f;
+  --critical: #be123c;
+  --series-1: #2563eb;
+  --series-2: #0f9f6e;
+}
+.dark {
+  color-scheme: dark;
+  --page: #0a1330;
+  --surface: #111e45;
+  --raised: #182854;
+  --line: #2a3b70;
+  --ink: #eef3ff;
+  --muted: #a9b7dc;
+  --brand: #2a62ee;
+  --brand-ink: #ffffff;
+  --mint: #34d399;
+  --good: #34d399;
+  --warn: #fbbf24;
+  --serious: #fb923c;
+  --critical: #fb7185;
+  --series-1: #5b8cff;
+  --series-2: #10b981;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-mint: var(--mint);
+  --color-good: var(--good);
+  --color-warn: var(--warn);
+  --color-serious: var(--serious);
+  --color-critical: var(--critical);
+  --font-sans: 'Anek Latin Variable', 'Anek Kannada Variable', 'Anek Devanagari Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  * { border-color: var(--line); }
+  html { scroll-behavior: smooth; }
+  body { background: var(--page); color: var(--ink); font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.5; }
+  h1, h2, h3 { text-wrap: balance; line-height: 1.12; }
+  /* The width axis is the display voice: headings run wide, everything else stays at normal width. */
+  h1, h2 { font-stretch: 118%; font-weight: 700; letter-spacing: -0.012em; }
+  h3 { font-weight: 650; }
+  p { text-wrap: pretty; }
+  /* Grid children may shrink below their content, so wide tables scroll inside their own box. */
+  .grid > * { min-width: 0; }
+  :focus-visible { outline: 3px solid var(--series-1); outline-offset: 2px; border-radius: 4px; }
+  button:not(:disabled), [role='button'] { cursor: pointer; }
+  [lang='kn'], [lang='hi'] { line-height: 1.6; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* map */
+.leaflet-container { background: var(--raised); font: inherit; z-index: 0; }
+.leaflet-container a { color: var(--brand); }
+.dark .leaflet-tile-pane { filter: invert(1) hue-rotate(190deg) brightness(0.85) saturate(0.6); }
+.dark .leaflet-bar a, .dark .leaflet-control-attribution { background: var(--surface); color: var(--ink); border-color: var(--line); }
+.dark .leaflet-control-attribution a { color: var(--mint); }
+.dark .leaflet-popup-content-wrapper, .dark .leaflet-popup-tip { background: var(--surface); color: var(--ink); }
+.pin { display: grid; place-items: center; border-radius: 50% 50% 50% 4px; transform: rotate(-45deg); border: 2px solid #fff; box-shadow: 0 1px 4px rgb(0 0 0 / 0.4); color: #fff; font-weight: 700; font-size: 13px; line-height: 1; }
+.pin > span { transform: rotate(45deg); }
+.pin-LOW { background: #475a8c; }
+.pin-MEDIUM { background: #1f55e0; }
+.pin-HIGH { background: #b4430f; }
+.pin-CRITICAL { background: #be123c; }
+.pin-done { background: #047857; }
+.cluster { display: grid; place-items: center; border-radius: 999px; background: #0b1638; color: #fff; border: 3px solid #5b8cff; font-weight: 700; }
